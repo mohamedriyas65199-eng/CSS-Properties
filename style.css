@@ -1,0 +1,44 @@
+*{
+    box-sizing:border-box;
+}
+.parent{
+    border:6px solid red;
+    width:1000px;
+    height:1000px;
+    color:whitesmoke;
+    padding-left:90px;
+    margin-left:60px;
+    margin-top:50px;
+    position:relative;
+}
+.child{
+    width:100px;
+    height:60px;
+
+}
+.child1{
+    background-color: black;
+    position:absolute;
+    top:600px;
+}
+.child2{
+    background-color:darkblue;
+    position:relative;
+    top:500px;
+    left:110px;
+}
+.child3{
+    background-color: darkgreen;
+    position:fixed;
+    bottom:200px;
+}
+.child4{
+    background-color: blueviolet;
+    position:sticky;
+    top:50px;
+}
+.child5{
+    background:linear-gradient(orange,blue);
+    position:relative;
+    left:500px;
+}
